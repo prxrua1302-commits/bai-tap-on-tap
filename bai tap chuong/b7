@@ -1,0 +1,12 @@
+class Student:
+    def __init__(self, name, score):
+        self.name = name
+        self.score = score
+
+
+sv1 = Student("A", 10)
+sv2 = Student("B", 8)
+print("Tên:", sv1.name)
+print("Điểm:", sv1.score)
+print("Tên:", sv2.name)
+print("Điểm:", sv2.score)

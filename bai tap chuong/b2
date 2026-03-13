@@ -1,0 +1,19 @@
+a = float(input("Nhập a: "))
+b = float(input("Nhập b: "))
+ 
+luythua = a ** b
+print(f"{a} mũ {b} là: {luythua}")
+
+canbachaicuaa = a ** 0.5
+print(f"Căn bậc hai của {a} là: {canbachaicuaa}")
+canbachaicuab =  b ** 0.5
+print(f"Căn bậc hai của {b} là: {canbachaicuab}")
+
+chialaynguyen = a // b
+print(f"{a} chia lấy nguyên {b} là: {chialaynguyen}")
+
+chialaydu = a / b
+print(f"{a} chia lấy dư {b} là: {chialaydu}")
+
+lamtronso = round(a / b)
+print(f"{a} chia {b} làm tròn là: {lamtronso}")

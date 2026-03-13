@@ -1,0 +1,21 @@
+import random
+M = int(input("Nhập M: "))
+N = int(input("Nhập N: "))
+matrix = [[random.randint(0, 100) for _ in range(N)] for _ in range(M)]
+print("Ma trận:")
+for row in matrix:
+    print(row)
+row_index = int(input("nhập hàng bạn muốn xem:"))
+if 0 <= row_index < M:
+    print(f"Hàng {row_index }:", matrix[row_index - 1])
+else: 
+        print("Hàng không hợp lệ.")
+
+col_index = int(input("nhập cột bạn muốn xem:"))
+if 0 <= col_index  < N:
+    print(f"Cột {col_index }:", [matrix[i][col_index - 1] for i in range(M)])
+else:
+        print("Cột không hợp lệ.")
+
+max_value = max(max(row) for row in matrix)
+print("Giá trị lớn nhất trong ma trận:", max_value)
